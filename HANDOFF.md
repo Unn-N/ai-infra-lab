@@ -228,3 +228,5 @@ Softmax 已经历示例阅读、用户重写、shared 归约到 warp 归约、�
 2026-11-19：按用户要求建立RTX5070硬件档案notes/38及data/2026-11-19-gpu-hardware。只查询CUDA能力与当前状态，未发射计算kernel。实测48SM、48warp/SM、65536个32位寄存器/SM、100KiB可用shared/SM、单block opt-in99KiB、L2 48MiB。核对官方型号与GB205架构，区分128KiB统一L1/shared物理区域和100KiB shared可配容量。当前notes/35 GEMM仍128regs/线程、81KiB shared、1block/SM，查询程序与源SHA匹配。保存PCIe当前Gen5x8/最大x16快照，未诊断原因；没有将其归因到kernel性能。
 
 2026-12-03：整理 2026-11-25 的 [严格 FP32 cuBLAS 对照](notes/39-gemm-cublas-paired.md)。双层流水线版在 2048、4096 的配对吞吐分别约为 cuBLAS 的 67%、77%，每次分别多用约 0.43 ms、2.11 ms。两组数据分开运行，4096 测得的相对差距缩小，原因尚未定位。warp 重排仍基本持平。保留当次 benchmark 源码、四份原始计时、抽样验证结果和复现命令。
+
+2026-12-03：用户亲手完成 naive 与 16×16 shared 分块 GEMM，源码保存在 `handwrite/`。从固定手算输入扩展到运行时尺寸、可复现随机输入和 CPU 逐元素对照。复测 naive 输出 `4 5 10 11`，tiled 的 `35×29×41` 尾块用例最大绝对误差约 1.43e-6。实现过程、卡点与复现命令见 [notes/40](notes/40-gemm-handwrite.md)。

@@ -132,6 +132,7 @@ nvcc -O3 -arch=sm_120 gemm/gemm_self_bench.cu -o build/gemm_self_bench && ./buil
 | [37 · 实验检查点](notes/37-gemm-checkpoint.md) | 提交状态、当前源码分工、验证边界与桌面显卡测量约定 |
 | [38 · 我的RTX5070](notes/38-gpu-hardware.md) | 本机资源查询、官方架构规格，以及当前GEMM驻留计算 |
 | [39 · GEMM 与 cuBLAS 的同精度对照](notes/39-gemm-cublas-paired.md) | 2048、4096 两组配对计时，手写版分别达到 cuBLAS 约 67%、77% 的吞吐 |
+| [40 · 手写 naive 和 tiled GEMM](notes/40-gemm-handwrite.md) | 从线程索引写到 shared 分块、尾块补零和 CPU 正确性对照 |
 
 **编译产物统一输出到 `build/`**，源码目录保持干净。`build/` 已在 `.gitignore` 里，不用每次想“这个要不要提交”。
 
