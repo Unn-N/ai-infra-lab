@@ -1,0 +1,11 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN10warp_trial10gemm_tiledEPKfS1_Pfiii' for 'sm_120'
+ptxas info    : Function properties for _ZN10warp_trial10gemm_tiledEPKfS1_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 55.299 ms
+ptxas info    : Compiling entry function '_ZN8pipeline10gemm_tiledEPKfS1_Pfiii' for 'sm_120'
+ptxas info    : Function properties for _ZN8pipeline10gemm_tiledEPKfS1_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 27.488 ms

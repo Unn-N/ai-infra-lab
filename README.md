@@ -130,6 +130,8 @@ nvcc -O3 -arch=sm_120 gemm/gemm_self_bench.cu -o build/gemm_self_bench && ./buil
 | [35 · shared到寄存器双缓冲](notes/35-gemm-register-pipeline.md) | 保留外层流水线；2048配对加速约1.11倍，128寄存器且无溢出 |
 | [36 · warp输出分工](notes/36-gemm-warp-layout.md) | 每warp 16×128→32×64；2048配对约1.004倍，未证实稳定收益 |
 | [37 · 实验检查点](notes/37-gemm-checkpoint.md) | 提交状态、当前源码分工、验证边界与桌面显卡测量约定 |
+| [38 · 我的RTX5070](notes/38-gpu-hardware.md) | 本机资源查询、官方架构规格，以及当前GEMM驻留计算 |
+| [39 · GEMM 与 cuBLAS 的同精度对照](notes/39-gemm-cublas-paired.md) | 2048、4096 两组配对计时，手写版分别达到 cuBLAS 约 67%、77% 的吞吐 |
 
 **编译产物统一输出到 `build/`**，源码目录保持干净。`build/` 已在 `.gitignore` 里，不用每次想“这个要不要提交”。
 

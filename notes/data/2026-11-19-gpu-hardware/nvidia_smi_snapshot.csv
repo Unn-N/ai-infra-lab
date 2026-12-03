@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB], pci.bus_id, pcie.link.gen.current, pcie.link.gen.max, pcie.link.width.current, pcie.link.width.max, clocks.current.sm [MHz], clocks.current.memory [MHz], clocks.max.sm [MHz], clocks.max.memory [MHz], temperature.gpu, power.draw [W], power.limit [W]
+NVIDIA GeForce RTX 5070, 621.01, 12227 MiB, 00000000:01:00.0, 5, 5, 8, 16, 795 MHz, 14001 MHz, 3090 MHz, 14001 MHz, 51.40, 25.43 W, 250.00 W

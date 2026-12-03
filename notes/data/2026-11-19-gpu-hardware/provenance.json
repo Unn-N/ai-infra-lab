@@ -1,0 +1,24 @@
+{
+  "date_local": "2026-11-19",
+  "timezone": "Asia/Hong_Kong",
+  "method": "CUDA capability queries and nvidia-smi; no compute workload or benchmark",
+  "gemm_source": "gemm/gemm_self_float4_reg8_bpad_register_pipeline.cu",
+  "gemm_source_sha256": "570d2bb49cd98d7ac61217dcf44792da29b85acf182d654b0f3cc02fbffe4898",
+  "gemm_resource_executable": "build/register_pipeline_2026-11-17/inner/resource",
+  "kernel_instructions_not_remeasured": true,
+  "capability_compile_command": [
+    "/usr/local/cuda/bin/nvcc",
+    "-O2",
+    "hardware_probe.cu",
+    "-o",
+    "hardware_probe"
+  ],
+  "capability_run_command": [
+    "./hardware_probe"
+  ],
+  "sources": [
+    "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/",
+    "https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf",
+    "https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/compute-capabilities.html"
+  ]
+}
